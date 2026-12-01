@@ -5,7 +5,7 @@ import "./css/Media.css";
 const EXPERIENCES = [
     {
         timeline: "2026 — Present",
-        position: "Junior Software Developer",
+        position: "Software Developer I",
         company: "Belvista Software (Full-Time)",
         description:
             "Participating in daily stand-ups regarding various client-related solutions. Contributing to both Belvista's internal and external clients' product development. Having a chance to work across the full stack: C# (.NET), React (TypeScript), SQL (T-SQL).",
